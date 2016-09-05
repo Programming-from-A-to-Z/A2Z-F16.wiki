@@ -1,5 +1,3 @@
-# Week 1 Homework
-
 1. Sign up for the [A2Z Google Group](https://groups.google.com/a/nyu.edu/forum/#!forum/a2z-group)
 2. Accept invite to slack #a2z channel (optional)
 2. Add something that inspires you to [this page of references](https://github.com/shiffman/A2Z-F16/wiki/References).
