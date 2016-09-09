@@ -4,4 +4,4 @@
 
 ## Other pages
 
-* [Project inspiration / references](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/References)
+* [Project inspiration / references](https://github.com/shiffman/Programming-from-A-to-Z-F16/wiki/References)
