@@ -25,6 +25,7 @@
    * [Moveable Type](http://o-c-r.org/portfolio/moveable-type/)
    * [Shuffle](http://o-c-r.org/portfolio/shuffle/)
    * [Shakespeare Machine](http://o-c-r.org/portfolio/shakespeare-machine/)
+   * [Carl Andre](http://www.tate.org.uk/about/projects/carl-andre-complete-poems/)
 
 ## blogs / books / resources
 * [Secretlife of Pronouns](http://secretlifeofpronouns.com/)
