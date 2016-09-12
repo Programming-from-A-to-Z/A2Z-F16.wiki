@@ -8,6 +8,7 @@
 * [N+7 technique](http://www.languageisavirus.com/articles/articles.php?subaction=showcomments&id=1161978000#.VfHDT51Viko)
 * [A Hundred Thousand Billion Poems](http://www.bevrowe.info/Queneau/QueneauRandom_v4.html) by [Raymond Queneau](https://en.wikipedia.org/wiki/Raymond_Queneau)
 * [RACTER](https://en.wikipedia.org/wiki/Racter)
+* [Kurt Schwitters Ursonate](http://www.costis.org/x/schwitters/ursonate.htm) A Dada classic
 
 
 ## Artists / Writers / etc.
