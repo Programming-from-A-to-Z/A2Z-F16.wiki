@@ -35,7 +35,7 @@
 * Chelsea -- 
 * Daniel --
 * Chino --
-* Jared --
+* Jared -- [Shuffling Poems](http://www.gemuse.org/2016/09/09/a-machine-for-shuffling-poems/)
 * Jessica -- [Color Substitution](https://jessipedia.github.io/color_substitution/)
 * Leslie -- 
 * Marcela -- 
