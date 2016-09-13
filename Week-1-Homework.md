@@ -38,8 +38,8 @@
 * Jessica --
 * Joakim --
 * Leslie -- 
-* Marcela Nowak -- 
-* Nikita Huggins -- 
+* Marcela -- 
+* Nikita -- 
 * Ravyn -- 
 * Rebecca L -- 
 * Serena -- 
