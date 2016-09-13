@@ -33,7 +33,7 @@
 * Ruta -- [Vertext](https://rutaitp.github.io/week1/)
 * Ondina -- [Walt Whitman] (https://ondinafrate.github.io/Walt-Whitman-Poem/)
 * Chelsea -- 
-* Daniel --
+* Daniel -- [The Language ReCreation Machine](http://danielsilber-baker.com/pinegrowHW_week1/)
 * Chino --
 * Jared -- [Shuffling Poems](http://www.gemuse.org/2016/09/09/a-machine-for-shuffling-poems/)
 * Jessica -- [Color Substitution](https://jessipedia.github.io/color_substitution/)
