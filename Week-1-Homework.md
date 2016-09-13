@@ -34,7 +34,7 @@
 * Ondina -- [Walt Whitman] (https://ondinafrate.github.io/Walt-Whitman-Poem/)
 * Chelsea -- 
 * Daniel -- [The Language ReCreation Machine](http://danielsilber-baker.com/pinegrowHW_week1/)
-* Chino --
+* Chino -- [add-subtract](https://chjno.github.io/a2z/add-subtract/)
 * Jared -- [Shuffling Poems](http://www.gemuse.org/2016/09/09/a-machine-for-shuffling-poems/)
 * Jessica -- [Color Substitution](https://jessipedia.github.io/color_substitution/)
 * Leslie -- 
