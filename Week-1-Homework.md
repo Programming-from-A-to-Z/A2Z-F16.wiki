@@ -42,6 +42,6 @@
 * Nikita -- 
 * Ravyn -- 
 * rebecca l -- [Permutation Nation!] (http://oldobjectsnewideas.com/_a2Z/_hw1/)
-* Serena -- 
+* Serena -- [Poetry Exchange] (https://serenaparr.github.io/PoetryProgramming/)
 * Viniyata -- [Soundstories](http://itp.viniyatapany.com/programming-a2z/paz-week1/)
 * Ying -- [Clean Your Vocabulary Wall!] (http://heying.info/Vocabulary_Wall/)
