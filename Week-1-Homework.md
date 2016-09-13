@@ -41,7 +41,7 @@
 * Marcela -- 
 * Nikita -- 
 * Ravyn -- 
-* Rebecca L -- 
+* rebecca l -- [Permutation Nation!] (http://oldobjectsnewideas.com/_a2Z/_hw1/)
 * Serena -- 
 * Viniyata -- 
 * Ying --
