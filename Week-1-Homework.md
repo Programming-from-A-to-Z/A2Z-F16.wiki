@@ -31,3 +31,17 @@
 * Becca -- [Finnegans Wake-ify](http://rebecca-ricks.com/blog/Finnegans-wakeify/index.html)
 * Isabel -- [Text Mixage](http://isabel-donlon.com/a2z/week1/) 
 * Ruta -- [Vertext](https://rutaitp.github.io/week1/)
+* Chelsea -- 
+* Daniel --
+* Chino --
+* Jared --
+* Jessica --
+* Joakim --
+* Leslie -- 
+* Marcela Nowak -- 
+* Nikita Huggins -- 
+* Ravyn -- 
+* Rebecca L -- 
+* Serena -- 
+* Viniyata -- 
+* Ying --
