@@ -36,7 +36,7 @@
 * Daniel --
 * Chino --
 * Jared --
-* Jessica --
+* Jessica -- [Color Substitution](https://jessipedia.github.io/color_substitution/)
 * Leslie -- 
 * Marcela -- 
 * Nikita -- 
