@@ -38,7 +38,7 @@
 * Jared -- [Shuffling Poems](http://www.gemuse.org/2016/09/09/a-machine-for-shuffling-poems/)
 * Jessica -- [Color Substitution](https://jessipedia.github.io/color_substitution/)
 * Leslie -- 
-* Marcela -- 
+* Marcela -- [ Synonyms & Uppercase letters](http://itp.marcelanowak.com/synonyms-uppercase/)
 * Nikita -- 
 * Ravyn -- N+7 
 * rebecca l -- [Permutation Nation!] (http://oldobjectsnewideas.com/_a2Z/_hw1/)
