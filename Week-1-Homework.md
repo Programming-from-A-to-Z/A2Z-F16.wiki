@@ -23,6 +23,7 @@
 
 ## Questions?
 * add your question here
+
 *Ruta: could we quickly go over how to push project from Desktop into existing empty repository on Github? I kept getting two errors "src refspec gh-pages does not match any." and "failed to push some refs to 'https://github.com/rutaitp/week1'" and ended simply uploading files.
 
 ## Add your name / link to your assignment below
