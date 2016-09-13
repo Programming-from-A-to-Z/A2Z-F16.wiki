@@ -40,7 +40,7 @@
 * Leslie -- 
 * Marcela -- [ Synonyms & Uppercase letters](http://itp.marcelanowak.com/synonyms-uppercase/)
 * Nikita -- [Trini Language Mashup](http://nikitahuggins.com/Projects/A-Z/trini_mashup/)
-* Ravyn -- N+7 
+* Ravyn -- N+7 (https://ravynwhitley.github.io/a2zweek1hw/)
 * rebecca l -- [Permutation Nation!] (http://oldobjectsnewideas.com/_a2Z/_hw1/)
 * Serena -- [Poetry Exchange] (https://serenaparr.github.io/PoetryProgramming/)
 * Viniyata -- [Soundstories](http://itp.viniyatapany.com/programming-a2z/paz-week1/)
