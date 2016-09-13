@@ -39,7 +39,7 @@
 * Jessica -- [Color Substitution](https://jessipedia.github.io/color_substitution/)
 * Leslie -- 
 * Marcela -- [ Synonyms & Uppercase letters](http://itp.marcelanowak.com/synonyms-uppercase/)
-* Nikita -- 
+* Nikita -- [Trini Language Mashup](http://nikitahuggins.com/Projects/A-Z/trini_mashup/)
 * Ravyn -- N+7 
 * rebecca l -- [Permutation Nation!] (http://oldobjectsnewideas.com/_a2Z/_hw1/)
 * Serena -- [Poetry Exchange] (https://serenaparr.github.io/PoetryProgramming/)
