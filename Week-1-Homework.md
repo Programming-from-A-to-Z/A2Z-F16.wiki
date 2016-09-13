@@ -32,7 +32,7 @@
 * Isabel -- [Text Mixage](http://isabel-donlon.com/a2z/week1/) 
 * Ruta -- [Vertext](https://rutaitp.github.io/week1/)
 * Ondina -- [Walt Whitman] (https://ondinafrate.github.io/Walt-Whitman-Poem/)
-* Chelsea -- 
+* Chelsea -- [Weight of Words] (https://chelseapfohl.github.io/weightofwords/weightofwords/)
 * Daniel -- [The Language ReCreation Machine](http://danielsilber-baker.com/pinegrowHW_week1/)
 * Chino -- [add-subtract](https://chjno.github.io/a2z/add-subtract/)
 * Jared -- [Shuffling Poems](http://www.gemuse.org/2016/09/09/a-machine-for-shuffling-poems/)
