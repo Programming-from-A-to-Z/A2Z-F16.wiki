@@ -1,5 +1,5 @@
 ## Assignment
-* Create a text processing machine as a single page app and/or design an exercise around regular expressions. Some ideas are:
+Create a text processing machine as a single page app and/or design an exercise around regular expressions. Some ideas are:
   * Chop up a text into words using `split()` and rebuild the text as separate `<span>` elements that you can interact with individually.  [Here is the example I developed in class](https://github.com/shiffman/A2Z-F16/tree/gh-pages/inclass/week2/word-interact-class) and [a similar sketch I made with this week's videos](https://github.com/shiffman/A2Z-F16/tree/gh-pages/inclass/week2/word-interact-youtube).
   * Create a programmatic version of the algorithm you invented in class and/or for week 1 homework.
   * Analyze the statistical properties of a text like in the [Flesch Index example](https://shiffman.github.io/A2Z-F16/week1-strings/09_flesch). 
