@@ -8,6 +8,8 @@ Create a text processing machine as a single page app and/or design an exercise 
   * Taking inspiration from the [Pirate Translator](http://www.apple.com/downloads/dashboard/calculate_convert/piratetranslator.html), re-imagine a text using `replace()`.
   * Investigate [RitaJS](https://github.com/dhowe/RiTaJS) to see what kinds of metadata you can glean from a string.  Here is [a quick and dirty example](https://shiffman.github.io/A2Z-F16/week1-strings/13_rita_sentence) that shows you how to get parts of speech tags for words.
 
+2. In preparation for next week, add a link to an API or some data source (even just data that appears in raw form on a web page) that interests you. I'll use this list to prepare examples for next week.
+
 ## Questions?
 * add your question here
 
