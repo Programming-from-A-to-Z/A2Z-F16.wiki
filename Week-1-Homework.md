@@ -37,7 +37,7 @@
 * Chino -- [add-subtract](https://chjno.github.io/a2z/add-subtract/)
 * Jared -- [Shuffling Poems](http://www.gemuse.org/2016/09/09/a-machine-for-shuffling-poems/)
 * Jessica -- [Color Substitution](https://jessipedia.github.io/color_substitution/)
-* Leslie -- 
+* Leslie -- [Almost Famous] (https://leslieruckman.github.io/a2zhomeworkW1/)
 * Marcela -- [ Synonyms & Uppercase letters](http://itp.marcelanowak.com/synonyms-uppercase/)
 * Nikita -- [Trini Language Mashup](http://nikitahuggins.com/Projects/A-Z/trini_mashup/)
 * Ravyn -- N+7 (https://ravynwhitley.github.io/a2zweek1hw/)
