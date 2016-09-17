@@ -14,3 +14,4 @@
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
+* Ruta -- [vertext](https://rutaitp.github.io/week2/)
