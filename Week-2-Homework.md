@@ -18,3 +18,4 @@
 * Joakim -- [KeyCode (again)](https://quach90.github.io/Programming-A2Z/Week-2/index.html)
 * Ondina -- [Travel Revealer](https://ondinafrate.github.io/A2Z/Travel-Revealer/)
 * Jessica -- [Color Substitution v2](http://itp.jscottdutcher.com/color_sub/)
+* Becca -- [Perennial Optimist](http://rebecca-ricks.com/blog/perennial-optimist/index.html)
