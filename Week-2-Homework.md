@@ -22,3 +22,18 @@
 * Ondina -- [Travel Revealer](https://ondinafrate.github.io/A2Z/Travel-Revealer/)
 * Jessica -- [Color Substitution v2](http://itp.jscottdutcher.com/color_sub/)
 * Becca -- [Perennial Optimist](http://rebecca-ricks.com/blog/perennial-optimist/index.html)
+* Isabel -- 
+* Chelsea --
+* Daniel -- 
+* Chino -- 
+* Jared -- 
+* Jessica -- 
+* Leslie --
+* Marcela --
+* Nikita --
+* Ravyn --
+* rebecca l --
+* Serena -- 
+* Viniyata -- 
+* Ying --
+* Xiting -- 
