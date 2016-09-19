@@ -17,3 +17,4 @@
 * Ruta -- [vertext](https://rutaitp.github.io/week2/)
 * Joakim -- [KeyCode (again)](https://quach90.github.io/Programming-A2Z/Week-2/index.html)
 * Ondina -- [Travel Revealer](https://ondinafrate.github.io/A2Z/Travel-Revealer/)
+* Jessica -- [Color Substitution v2](https://jessipedia.github.io/color_substitution/)
