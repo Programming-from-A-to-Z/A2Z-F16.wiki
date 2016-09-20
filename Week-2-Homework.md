@@ -25,7 +25,7 @@
 * Becca -- [Perennial Optimist](http://rebecca-ricks.com/blog/perennial-optimist/index.html)
 * Isabel -- 
 * Chelsea --
-* Daniel -- 
+* Daniel -- [Using Coding for More Accurate and Inclusive Gender Language in Text](http://danielsilber-baker.com/p5They/)
 * Chino -- 
 * Jared -- 
 * Jessica -- 
