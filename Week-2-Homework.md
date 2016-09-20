@@ -29,7 +29,7 @@
 * Ondina -- [Travel Revealer](https://ondinafrate.github.io/A2Z/Travel-Revealer/)
 * Jessica -- [Color Substitution v2](http://itp.jscottdutcher.com/color_sub/)
 * Becca -- [Perennial Optimist](http://rebecca-ricks.com/blog/perennial-optimist/index.html)
-* Isabel -- 
+* Isabel -- [P.O.S. Visual Breakdown](http://isabel-donlon.com/a2z/week2/)
 * Chelsea --
 * Daniel -- [Using Coding for More Accurate and Inclusive Gender Language in Text](http://danielsilber-baker.com/p5They/)
 * Chino -- 
