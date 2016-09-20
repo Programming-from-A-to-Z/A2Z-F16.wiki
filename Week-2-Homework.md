@@ -32,7 +32,7 @@
 * Isabel -- [P.O.S. Visual Breakdown](http://isabel-donlon.com/a2z/week2/)
 * Chelsea --
 * Daniel -- [Using Coding for More Accurate and Inclusive Gender Language in Text](http://danielsilber-baker.com/p5They/)
-* Chino -- [me sound smart](http://itp.chino.kim/a2z/me_sound_smart/) - wouldn't work on github pages because of https enforcement
+* Chino -- [me sound smart](http://itp.chino.kim/a2z/me_sound_smart/) (wouldn't work on github pages because of https enforcement)
 * Jared -- [Spelling Game] (http://www.gemuse.org/SpellingGame/)
 * Jessica -- 
 * Leslie -- [Almost Famous v2] (https://leslieruckman.github.io/a2zhomeworkW2/)
