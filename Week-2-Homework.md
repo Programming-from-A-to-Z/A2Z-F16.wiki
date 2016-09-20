@@ -32,7 +32,7 @@
 * Marcela --
 * Nikita --
 * Ravyn --
-* rebecca l --
+* rebecca l -- [permu-nation! (maybe? prbly not)] (http://oldobjectsnewideas.com/_a2Z/_hw2/)
 * Serena -- 
 * Viniyata -- 
 * Ying --
