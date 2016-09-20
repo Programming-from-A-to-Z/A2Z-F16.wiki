@@ -35,7 +35,7 @@
 * Chino -- 
 * Jared -- [Spelling Game] (http://www.gemuse.org/SpellingGame/)
 * Jessica -- 
-* Leslie --
+* Leslie -- [Almost Famous v2] (https://leslieruckman.github.io/a2zhomeworkW2/)
 * Marcela --
 * Nikita --
 * Ravyn -- [Blue] (https://ravynwhitley.github.io/Blue/)
