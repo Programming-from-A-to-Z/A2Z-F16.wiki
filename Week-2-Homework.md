@@ -38,7 +38,7 @@
 * Leslie --
 * Marcela --
 * Nikita --
-* Ravyn --
+* Ravyn -- [Blue] (https://ravynwhitley.github.io/Blue/)
 * rebecca l -- [permu-nation! (maybe? prbly not)] (http://oldobjectsnewideas.com/_a2Z/_hw2/)
 * Serena -- 
 * Viniyata -- 
