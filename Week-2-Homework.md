@@ -17,6 +17,7 @@
 * [NASA](https://api.nasa.gov/api.html) - The APOD is nice
 * [New York Public Library](http://api.repo.nypl.org/)
 * [Pokemon API](https://pokeapi.co/)
+* [Craig Protzel Lots of APIs](https://github.com/craigprotzel/Mashups/tree/master/__HELP#openish-apis)
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
