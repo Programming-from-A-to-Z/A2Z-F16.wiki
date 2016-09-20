@@ -41,4 +41,4 @@
 * Serena -- 
 * Viniyata -- 
 * Ying --
-* Xiting -- 
+* Yiting --  [Birthday wishes!](https://yitingliu.github.io/a2z/week2.html)
