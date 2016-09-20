@@ -18,6 +18,7 @@
 * [New York Public Library](http://api.repo.nypl.org/)
 * [Pokemon API](https://pokeapi.co/)
 * [Encyclopedia of Life](http://eol.org/api)
+* [Rome2Rio](https://www.rome2rio.com/documentation/)
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
