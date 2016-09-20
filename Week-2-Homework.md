@@ -42,5 +42,5 @@
 * rebecca l -- [permu-nation! (maybe? prbly not)] (http://oldobjectsnewideas.com/_a2Z/_hw2/)
 * Serena -- 
 * Viniyata -- 
-* Ying --
+* Ying -- [CheckWho] (http://heying.info/CheckWho/)
 * Yiting --  [Birthday wishes!](https://yitingliu.github.io/a2z/week2.html)
