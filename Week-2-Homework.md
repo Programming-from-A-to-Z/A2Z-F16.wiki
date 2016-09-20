@@ -16,6 +16,7 @@
 * add your API / data source here
 * [NASA](https://api.nasa.gov/api.html) - The APOD is nice
 * [New York Public Library](http://api.repo.nypl.org/)
+* [Pokemon API](https://pokeapi.co/)
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
