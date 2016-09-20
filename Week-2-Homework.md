@@ -20,6 +20,8 @@
 * [Encyclopedia of Life](http://eol.org/api)
 * [Rome2Rio](https://www.rome2rio.com/documentation/)
 * [Spotify API](https://developer.spotify.com/web-api/)
+* [Sunlight Foundation](http://sunlightfoundation.com/api/)
+* [Fillerama](http://chrisvalleskey.com/fillerama-post/)
 
 
 ## Add your name / link to your assignment below
