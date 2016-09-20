@@ -33,7 +33,7 @@
 * Chelsea --
 * Daniel -- [Using Coding for More Accurate and Inclusive Gender Language in Text](http://danielsilber-baker.com/p5They/)
 * Chino -- 
-* Jared -- 
+* Jared -- [Spelling Game] (http://www.gemuse.org/SpellingGame/)
 * Jessica -- 
 * Leslie --
 * Marcela --
