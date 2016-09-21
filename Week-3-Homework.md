@@ -1,1 +1,14 @@
-# Week 3
+## Assignment
+1. Look through [Corpora](https://github.com/dariusk/corpora).  What data sets interest you?  Contribute something back to Corpora that is not there in the form of a pull request.
+2. Use something "external" (other than p5.js) in a browser-based text experiment.  For example:
+  * Use [RiTa.js](https://github.com/dhowe/RiTaJS) or [NLP-Compromise](https://github.com/nlp-compromise/nlp_compromise) to analyze and/or modify text.
+  * Use a data source from [Corpora](https://github.com/dariusk/corpora) or some other API (NY Times, Wikipedia, etc.)
+  * Use [Wordnik](http://developer.wordnik.com/) to lookup meta-data about a word.
+
+I encourage you to think of creative interactions other than "submit text via a text box."  For example, what happens if you alter a user's text as they type?  What if you make DOM elements `contenteditable`?  What other experimental interactions can you invent?
+
+## Questions?
+* add your question here
+
+## Add your name / link to your assignment below
+* Name -- [link name](link url), any comments or other links
