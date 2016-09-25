@@ -12,4 +12,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
-* Joakim -- [PoS --> Senctence](https://quach90.github.io/Programming-A2Z/Week-3/)
+* Joakim -- [PoS --> Sentence](https://quach90.github.io/Programming-A2Z/Week-3/)
