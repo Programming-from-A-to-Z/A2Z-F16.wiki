@@ -14,3 +14,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Name -- [link name](link url), any comments or other links
 * Joakim -- [PoS --> Sentence](https://quach90.github.io/Programming-A2Z/Week-3/)
 * Ondina --[Poetry using RiTaJS](https://ondinafrate.github.io/Poetry-using-RiTaJS/)
+* bic --[Sayings Generator](ericbichan.com/junk/dont-do-the)
