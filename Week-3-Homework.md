@@ -15,3 +15,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Joakim -- [PoS --> Sentence](https://quach90.github.io/Programming-A2Z/Week-3/)
 * Ondina --[Poetry using RiTaJS](https://ondinafrate.github.io/Poetry-using-RiTaJS/)
 * bic --[Sayings Generator](http://www.ericbichan.com/junk/dont-do-the)
+* rebecca l --[broken emoji machine - console logged] (http://oldobjectsnewideas.com/_a2Z/_hw3/)
