@@ -22,3 +22,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Marcela -- [POS Rita] (http://www.itp.marcelanowak.com/rita-js/)
 * Jared -- [Very nerdy language game](http://www.gemuse.org/LanguageGame/)
 * Yiting -- [Is it a fruit?](https://yitingliu.github.io/a2z/week3.html)
+* Chino -- [me sound smart](http://itp.chino.kim/a2z/me_sound_smart/) - various improvements
