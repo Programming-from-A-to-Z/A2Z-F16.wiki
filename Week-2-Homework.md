@@ -41,7 +41,7 @@
 * Jessica -- 
 * Leslie -- [Almost Famous v2] (https://leslieruckman.github.io/a2zhomeworkW2/)
 * Marcela -- [ Word Replacer ] (http://itp.marcelanowak.com/word-replacer/)
-* Nikita --
+* Nikita -- [Talk Trini] (nikitahuggins.com/Projects/A-Z/regex)
 * Ravyn -- [Blue] (https://ravynwhitley.github.io/Blue/)
 * rebecca l -- [permu-nation! (maybe? prbly not)] (http://oldobjectsnewideas.com/_a2Z/_hw2/)
 * Serena -- 
