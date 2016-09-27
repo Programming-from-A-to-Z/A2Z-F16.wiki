@@ -21,3 +21,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Leslie -- [Fortune Cookie] (http://www.leslieruckman.com/ITP2016/a2z/W3/)
 * Marcela -- [POS Rita] (http://www.itp.marcelanowak.com/rita-js/)
 * Jared -- [Very nerdy language game](http://www.gemuse.org/LanguageGame/)
+* Yiting -- [Is it a fruit?](https://yitingliu.github.io/a2z/week3.html)
