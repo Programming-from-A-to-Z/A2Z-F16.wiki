@@ -20,3 +20,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * ruta -- [google sheet, rhyme and wikipedia] (https://rutaitp.github.io/week3/)
 * Leslie -- [Fortune Cookie] (http://www.leslieruckman.com/ITP2016/a2z/W3/)
 * Marcela -- [POS Rita] (http://www.itp.marcelanowak.com/rita-js/)
+* Jared -- [Very nerdy language game](http://www.gemuse.org/LanguageGame/)
