@@ -9,6 +9,7 @@ I encourage you to think of creative interactions other than "submit text via a 
 
 ## Questions?
 * add your question here
+* ruta: rhyme is returning the length of 0, i wonder what's going on (when I console.log, it works)
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
