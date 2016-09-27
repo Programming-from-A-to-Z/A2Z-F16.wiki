@@ -24,3 +24,5 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Yiting -- [Is it a fruit?](https://yitingliu.github.io/a2z/week3.html)
 * Chino -- [me sound smart](http://itp.chino.kim/a2z/me_sound_smart/) - various improvements
 * Daniel -- [Actionable Word Reports](http://danielsilber-baker.com/pAZWeek3/#);
+* Becca -- [Finnegans Wakeify](http://rebecca-ricks.com/blog/Finnegans-wakeify/index.html) - a few changes
+
