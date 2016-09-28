@@ -23,6 +23,7 @@
 * [Sunlight Foundation](http://sunlightfoundation.com/api/)
 * [Fillerama](http://chrisvalleskey.com/fillerama-post/)
 * [Feltron](http://feltron.com/)
+*[NYT(https://developer.nytimes.com/)
 
 
 
@@ -44,7 +45,7 @@
 * Nikita -- [Talk Trini] (http://www.nikitahuggins.com/Projects/A-Z/regex/)
 * Ravyn -- [Blue] (https://ravynwhitley.github.io/Blue/)
 * rebecca l -- [permu-nation! (maybe? prbly not)] (http://oldobjectsnewideas.com/_a2Z/_hw2/)
-* Serena -- 
+* Serena -- [excitable!](https://serenaparr.github.io/PoetryProgramming/excitable)
 * Viniyata -- 
 * Ying -- [CheckWho] (http://heying.info/CheckWho/)
 * Yiting --  [Birthday wishes!](https://yitingliu.github.io/a2z/week2.html)
