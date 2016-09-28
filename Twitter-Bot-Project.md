@@ -24,4 +24,4 @@
 * add your question here
 
 ## Bot links!
-* name, [bot account](link), [documentation post](link)
+* name, [bot twitter link](link), [documentation post](link)
