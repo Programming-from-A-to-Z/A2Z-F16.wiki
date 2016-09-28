@@ -1,6 +1,6 @@
 ### Read and Watch
 * [Strategies on Bot Poetics](https://harrygiles.org/2016/04/06/some-strategies-of-bot-poetics/) by Harry Giles
-* [Watch Darius Kazemi's Eyeo talk](https://vimeo.com/112289364)
+* [Watch Darius Kazemi's 2014 Eyeo talk](https://vimeo.com/112289364)
 * [New York Magazine article on bots](http://nymag.com/following/2015/11/12-weirdest-funniest-smartest-twitter-bots.html)
 * [Rules for Automation and Best Practices](https://support.twitter.com/articles/76915) from Twitter, [Bot Etiquette](http://tinysubversions.com/2013/03/basic-twitter-bot-etiquette/) by Darius Kazemi
 
