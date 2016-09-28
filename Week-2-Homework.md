@@ -23,7 +23,7 @@
 * [Sunlight Foundation](http://sunlightfoundation.com/api/)
 * [Fillerama](http://chrisvalleskey.com/fillerama-post/)
 * [Feltron](http://feltron.com/)
-*[NYT(https://developer.nytimes.com/)
+* [NYT(https://developer.nytimes.com/)
 
 
 
