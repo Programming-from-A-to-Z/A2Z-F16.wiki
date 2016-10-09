@@ -25,4 +25,4 @@
 
 ## Bot links!
 * name, [bot twitter link](link), [documentation post](link)
-* Ruta, [Where is Home?](https://twitter.com/whereishomeha), [documentation tbc](link)
+* Ruta, [Where is Home?](https://twitter.com/whereishomeha), [documentation](http://www.itpruta.com/where-is-home-prototyping-and-user-testing/)
