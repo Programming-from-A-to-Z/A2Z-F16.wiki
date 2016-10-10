@@ -31,7 +31,7 @@
 * Ying -- 
 * Isabel -- 
 * Ondina -- 
-* Chelsea -- 
+* Chelsea -- [women_in_tech_](https://twitter.com/women_in_tech_)
 * Daniel -- 
 * Chino -- 
 * Serena --
