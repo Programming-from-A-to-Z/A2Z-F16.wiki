@@ -27,3 +27,6 @@
 * name, [bot twitter link](link), [documentation post](link)
 * Ruta, [Where is Home?](https://twitter.com/whereishomeha), [documentation](http://www.itpruta.com/where-is-home-prototyping-and-user-testing/)
 * Ravyn Whitley, [AllABotSolange] (https://twitter.com/ravnlw), [documentation](http://www.ravynwhitley.com/twitter-bot-a2z-allabotsolange/)
+* Joakim, [DogeNewz] (https://twitter.com/DogeNewz), [documentation](http://www.joakimquach.com/blog/fall-2016/programming-from-a-to-z/twitter-bot)
+
+ 
