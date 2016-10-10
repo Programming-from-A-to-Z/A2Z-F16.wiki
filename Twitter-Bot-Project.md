@@ -41,7 +41,7 @@
 * Marcela -- 
 * Nikita --
 * Jessica -- 
-* rebecca l -- [emojiMountain](https://twitter.com/emojiMountain), [documentation](http://oldobjectsnewideas.com/emojimountain/)
+* rebecca l -- [emojiMountain](https://twitter.com/emojiMountain), [bot doc](http://oldobjectsnewideas.com/emojimountain/)
 
 
  
