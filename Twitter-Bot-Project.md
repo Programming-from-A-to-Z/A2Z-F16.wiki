@@ -41,7 +41,7 @@
 * Leslie --
 * Marcela -- 
 * Nikita -- [Tantie Tweets: Trinidad Language Bot](https://twitter.com/trinilanguage)
-* Jessica -- 
+* Jessica -- [UnseenPlacesUSA](https://twitter.com/UnseenPlacesUSA),[bot doc](http://itp.jscottdutcher.com/?p=323)
 * rebecca l -- [emojiMountain](https://twitter.com/emojiMountain), [bot doc](http://oldobjectsnewideas.com/emojimountain/)
 
 
