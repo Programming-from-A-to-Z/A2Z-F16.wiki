@@ -33,7 +33,7 @@
 * Isabel [If you see something, tweet something] (https://twitter.com/theRealGreggT), [documentation] (http://www.isabel-donlon.com/blob/2016/10/11/twitterbot/)
 * Ondina -- [Generative Design] (https://twitter.com/generativdesign), [documentation](http://ondinafrate.com/2016/10/09/generative-design-twitter-bot/)
 * Chelsea -- [women_in_tech_](https://twitter.com/women_in_tech_)
-* Daniel -- 
+* Daniel -- * Daniel -- [documentation](https://medium.com/@daniel.hershel/a-surrealist-poetry-twitter-bot-c529a679c57a#.tonx8iv21)
 * Chino -- [walker](https://twitter.com/walking_around_)
 * Serena --
 * Becca -- [crystal gazing] (https://twitter.com/gimmeafortune), [documentation](http://rebecca-ricks.com/2016/10/11/crystal-gazing-a-twitter-bot-that-uses-computer-vision-to-describe-images/)
