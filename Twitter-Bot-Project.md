@@ -39,7 +39,7 @@
 * Jared -- 
 * Leslie --
 * Marcela -- 
-* Nikita --
+* Nikita -- [Tantie Tweets: Trinidad Language Bot](https://twitter.com/trinilanguage)
 * Jessica -- 
 * rebecca l -- [emojiMountain](https://twitter.com/emojiMountain), [bot doc](http://oldobjectsnewideas.com/emojimountain/)
 
