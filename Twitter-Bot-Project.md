@@ -37,7 +37,7 @@
 * Chino -- [walker](https://twitter.com/walking_around_)
 * Serena --
 * Becca -- 
-* Jared -- 
+* Jared -- [Useful Want Ads] (https://twitter.com/UsefulWantAds) [documentation] (http://www.gemuse.org/2016/10/11/useful-want-ads/)
 * Leslie --
 * Marcela -- 
 * Nikita -- [Tantie Tweets: Trinidad Language Bot](https://twitter.com/trinilanguage)
