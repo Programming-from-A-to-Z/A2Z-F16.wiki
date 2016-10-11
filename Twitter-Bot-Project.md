@@ -28,6 +28,7 @@
 * Ruta, [Where is Home?](https://twitter.com/whereishomeha), [documentation](http://www.itpruta.com/where-is-home-prototyping-and-user-testing/)
 * Ravyn Whitley, [AllABotSolange] (https://twitter.com/ravnlw), [documentation](http://www.ravynwhitley.com/twitter-bot-a2z-allabotsolange/)
 * Joakim, [DogeNewz] (https://twitter.com/DogeNewz), [documentation](http://www.joakimquach.com/blog/fall-2016/programming-from-a-to-z/twitter-bot)
+* Yiting -- [What color is it? What time is it?](https://twitter.com/time_colors),[documentation](http://www.yitingliu.com/a2z/twitterbot/)
 * Ying -- 
 * Isabel -- 
 * Ondina -- [Generative Design] (https://twitter.com/generativdesign), [documentation](http://ondinafrate.com/2016/10/09/generative-design-twitter-bot/)
