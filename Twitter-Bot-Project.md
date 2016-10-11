@@ -36,7 +36,7 @@
 * Daniel -- * Daniel -- [documentation](https://medium.com/@daniel.hershel/a-surrealist-poetry-twitter-bot-c529a679c57a#.tonx8iv21)
 * Chino -- [walker](https://twitter.com/walking_around_)
 * Serena --
-* Becca -- [crystal gazing] (https://twitter.com/gimmeafortune), [documentation](http://rebecca-ricks.com/2016/10/11/crystal-gazing-a-twitter-bot-that-uses-computer-vision-to-describe-images/)
+* Becca -- [crystal gazing] (https://twitter.com/gimmeafortune), [documentation](http://rebecca-ricks.com/2016/10/11/crystal-gazing-a-twitter-bot-that-uses-computer-vision-to-describe-images/) + bonus! [Honor Code Rules] (https://twitter.com/honorcoderules)
 * Jared -- [Useful Want Ads] (https://twitter.com/UsefulWantAds) [documentation] (http://www.gemuse.org/2016/10/11/useful-want-ads/)
 * Leslie --
 * Marcela -- 
