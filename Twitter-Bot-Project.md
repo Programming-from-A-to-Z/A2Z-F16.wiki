@@ -36,7 +36,7 @@
 * Daniel -- 
 * Chino -- [walker](https://twitter.com/walking_around_)
 * Serena --
-* Becca -- [crystal gazing] (https://twitter.com/gimmeafortune) [documentation](http://rebecca-ricks.com/2016/10/11/crystal-gazing-a-twitter-bot-that-uses-computer-vision-to-describe-images/)
+* Becca -- [crystal gazing] (https://twitter.com/gimmeafortune), [documentation](http://rebecca-ricks.com/2016/10/11/crystal-gazing-a-twitter-bot-that-uses-computer-vision-to-describe-images/)
 * Jared -- [Useful Want Ads] (https://twitter.com/UsefulWantAds) [documentation] (http://www.gemuse.org/2016/10/11/useful-want-ads/)
 * Leslie --
 * Marcela -- 
