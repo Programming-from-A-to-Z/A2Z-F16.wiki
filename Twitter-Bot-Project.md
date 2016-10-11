@@ -34,7 +34,7 @@
 * Ondina -- [Generative Design] (https://twitter.com/generativdesign), [documentation](http://ondinafrate.com/2016/10/09/generative-design-twitter-bot/)
 * Chelsea -- [women_in_tech_](https://twitter.com/women_in_tech_)
 * Daniel -- 
-* Chino -- 
+* Chino -- [walker](https://twitter.com/walking_around_)
 * Serena --
 * Becca -- 
 * Jared -- 
