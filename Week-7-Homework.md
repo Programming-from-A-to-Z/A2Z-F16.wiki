@@ -12,4 +12,4 @@ Use a markov chain to generate text. It's not required to write new code for thi
 
 ## Markov Chain Exercise:
 * Jared Friedman - Imaginary Word of the Day (https://twitter.com/ImaginaryWotD) A bot that generates an imaginary word and its definition, using the 1913 Webster's Dictionary
-* Name -- [link name](link url), any comments or other links
+* Name -- [Chelsea Pfohl](https://chelseapfohl.github.io/SVUPoetry/), generates poetry based on Law & Order SVU William Lewis story arc related dialogue
