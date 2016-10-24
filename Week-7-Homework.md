@@ -14,4 +14,4 @@ Use a markov chain to generate text. It's not required to write new code for thi
 * Jared Friedman - Imaginary Word of the Day (https://twitter.com/ImaginaryWotD) A bot that generates an imaginary word and its definition, using the 1913 Webster's Dictionary
 * Name -- [Chelsea Pfohl](https://chelseapfohl.github.io/SVUPoetry/), generates poetry based on Law & Order SVU William Lewis story arc related dialogue
 * Joakim - [Tweet Maker] (http://jgq208.itp.io:3000/) An attempt to use twitter to feed and generate tweets.
-* Ondina - [Speech Comparison](http://ondinafrate.com/A2Z/speech_comparison/) [Markov Speech Generator](http://ondinafrate.com/A2Z/markov_speechgenerator/)
+* Ondina - [Speech Comparison](http://ondinafrate.com/A2Z/speech_comparison/) [Markov Speech Generator](http://ondinafrate.com/A2Z/markov_speechgenerator/) [Markov using Node](http://ondinafrate.com/2016/10/23/markov-chains/)
