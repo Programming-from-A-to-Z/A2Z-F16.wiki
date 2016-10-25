@@ -15,3 +15,4 @@ Use a markov chain to generate text. It's not required to write new code for thi
 * Name -- [Chelsea Pfohl](https://chelseapfohl.github.io/SVUPoetry/), generates poetry based on Law & Order SVU William Lewis story arc related dialogue
 * Joakim - [Tweet Maker] (http://jgq208.itp.io:3000/) An attempt to use twitter to feed and generate tweets.
 * Ondina - [Speech Comparison](http://ondinafrate.com/A2Z/speech_comparison/)  [Markov Speech Generator](http://ondinafrate.com/A2Z/markov_speechgenerator/)  [Markov using Node](http://oef208.itp.io:3000/) [Blog](http://ondinafrate.com/2016/10/23/markov-chains/)
+* Jess - [Thanks rObama!](http://itp.jscottdutcher.com/obama_markov/)
