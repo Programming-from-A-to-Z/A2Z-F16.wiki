@@ -22,3 +22,4 @@ Use a markov chain to generate text. It's not required to write new code for thi
 * Isabel [Music Video] (http://www.isabel-donlon.com/blob/2016/10/24/part-of-you-indefinitely/)
 * Serena [Post-Apocalypse Style Section] (https://github.com/SerenaParr/styleSection) - adding to github pages
 * Yiting [Abstract Image Generator] (https://yitingliu.github.io/a2z/markov-image/index.html)
+* Marcela [Harry Potter & Lord of The Rings mixer] (http://itp.marcelanowak.com/markov-chain-harry-of-the-rings/)
