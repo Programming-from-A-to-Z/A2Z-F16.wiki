@@ -18,3 +18,4 @@ Use a markov chain to generate text. It's not required to write new code for thi
 * Jess - [Thanks rObama!](http://itp.jscottdutcher.com/obama_markov/)
 * Becca - [OFFICIAL GENERAL ELECTION BALLOT](http://rebecca-ricks.com/blog/markov-ballot-2/index.html)
 * Nikita - [Tricked Down Nasty Woman, campaign speech generator](http://nikitahuggins.com/Projects/A-Z/election_speech/), generates campaign speeches by DT and HC based on text derived from things each candidate has said (at the debates and while campaigning).
+*Daniel - [Poetry Visualization](http://danielsilber-baker.com/d3PoetryVisualization/)
