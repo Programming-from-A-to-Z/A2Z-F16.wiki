@@ -21,3 +21,4 @@ Use a markov chain to generate text. It's not required to write new code for thi
 * Daniel - [Poetry Visualization](http://danielsilber-baker.com/d3PoetryVisualization/)
 * Isabel [Music Video] (http://www.isabel-donlon.com/blob/2016/10/24/part-of-you-indefinitely/)
 * Serena [Post-Apocalypse Style Section] (https://github.com/SerenaParr/styleSection) - adding to github pages
+* Yiting [Abstract Image Generator] (https://yitingliu.github.io/a2z/markov-image/index.html)
