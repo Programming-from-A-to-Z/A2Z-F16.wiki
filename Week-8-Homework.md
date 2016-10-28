@@ -15,6 +15,8 @@
 
 ## Questions?
 * add your question here
+* Ruta: save() and saveStrings() saves text one character per line... why so?
 
 ## Context-Free Grammar Exercise:
 * name, links, etc.
+* Ruta [code](https://rutaitp.github.io/tracery-exercise/), [documentation](http://www.itpruta.com/tracery-grammar/)
