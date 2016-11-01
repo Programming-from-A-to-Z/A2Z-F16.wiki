@@ -29,3 +29,4 @@
 * Jared [Cleaning and Tweaking my Imaginary Word Bot] (https://twitter.com/ImaginaryWotD)
 * Marcela [Harry Potter Generator](http://itp.marcelanowak.com/Programming%20from%20A%20to%20Z/harryPotter/)
 * Chino still working on [walker](https://twitter.com/walking_around_). doesn't do anything visibly different
+* Becca [Your Next Candidate] (https://twitter.com/yrcandidate) - still a work in progress
