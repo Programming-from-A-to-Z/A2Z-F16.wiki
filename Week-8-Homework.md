@@ -26,3 +26,4 @@
 * rebecca [emojiMt.] (https://twitter.com/emojiMountain) [info](https://github.com/rebleo/emojiMountain)
 * Jess [Wiki Scraper for UnseenPlacesUSA bot](https://github.com/jessipedia/UnseenPlacesUSA_scraper)
 * daniel [L-Systems Brushes](http://danielsilber-baker.com/pAZHW_grammars/)
+* Jared [Cleaning and Tweaking my Imaginary Word Bot] (https://twitter.com/ImaginaryWotD)
