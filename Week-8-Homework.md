@@ -30,3 +30,4 @@
 * Marcela [Harry Potter Generator](http://itp.marcelanowak.com/Programming%20from%20A%20to%20Z/harryPotter/)
 * Chino still working on [walker](https://twitter.com/walking_around_). doesn't do anything visibly different
 * Becca [Your Next Candidate] (https://twitter.com/yrcandidate) - still a work in progress
+* Leslie embedded [Mantra Machine](https://leslieruckman.github.io/mantra-machine/) in a page. Also figured out a plan for getting the bot to speak on the pi.
