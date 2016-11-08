@@ -24,3 +24,25 @@ Put together final project proposal. It's up to you to best present your idea, b
       * What are you unsure of? Conceptually and technically. 
 
 Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
+
+### Nov 15
+* Chelsea
+* Daniel
+* Leslie
+* Ondina
+* Joakim
+* Chino
+* Jared
+* Nikita
+* Jessica
+
+### Nov 22
+* Ying
+* Rebecca
+* Serena
+* Ravyn
+* Yiting
+* Isabel
+* Marcela
+* Becca
+* Ruta
