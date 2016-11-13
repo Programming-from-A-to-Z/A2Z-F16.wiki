@@ -6,6 +6,7 @@
 * [Twitter Bot Project](https://github.com/shiffman/A2Z-F16/wiki/Twitter-Bot-Project): Due Tues, Oct 11
 * [Week 7 - Markov](https://github.com/shiffman/A2Z-F16/wiki/Week-7-Homework)
 * [Week 8 - CFG](https://github.com/shiffman/A2Z-F16/wiki/Week-8-Homework)
+* [Final Project Proposals](https://github.com/shiffman/A2Z-F16/wiki/Final-Project-Proposals)
 
 ## Other pages
 
