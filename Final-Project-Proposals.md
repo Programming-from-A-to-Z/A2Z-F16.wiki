@@ -28,7 +28,6 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 ### Nov 15
 * Chelsea
 * Daniel
-* Leslie
 * Ondina
 * Joakim
 * Chino
@@ -44,5 +43,5 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Yiting
 * Isabel
 * Marcela
-* Becca
+* Becca & Leslie
 * Ruta
