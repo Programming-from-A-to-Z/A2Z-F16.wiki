@@ -28,8 +28,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 ### Nov 15
 * Chelsea
 * Daniel
-* Ondina
-* Joakim
+* [Ondina & Joakim] (http://ondinafrate.com/2016/11/14/final-project-proposal/)
 * Chino
 * Jared
 * Nikita
