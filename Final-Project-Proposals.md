@@ -43,4 +43,4 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Isabel
 * Marcela
 * Becca & Leslie
-* Ruta
+* [Ruta] (http://www.itpruta.com/programming-a2z-final-project-proposals/)
