@@ -14,7 +14,11 @@ $ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/mac/cpu/tensorf
 $ sudo pip install --upgrade $TF_BINARY_URL
 ```
 
-2. [Keras installation]
+2. [Keras installation](https://keras.io/#installation)
+
+```
+$ sudo pip install keras
+```
 
 ## Background Reading
   * [A Return to Machine Learning](https://medium.com/@kcimc/a-return-to-machine-learning-2de3728558eb#.q9kx12or4) by Kyle McDonald
