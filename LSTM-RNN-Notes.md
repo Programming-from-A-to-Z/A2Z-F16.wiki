@@ -2,19 +2,21 @@
   * Based on [RecurrentJS](https://github.com/karpathy/recurrentjs)
       * [RNN/LSTM with p5.js](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/recurrent-p5-js)
       * [RNN/LSTM node/express API](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/recurrent-node-js)
-  * Based on [Keras LSTM examples](https://github.com/fchollet/keras/tree/master/examples)
+  * Based on [Keras LSTM examples](https://github.com/fchollet/keras/tree/master/examples) and [LSTM IMDB Movie Review Tutorial](https://github.com/thenomemac/IMDB-LSTM-Tutorial/blob/master/imdbLSTM.ipynb) by Josiah Olson
       * [LSTM generator](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/lstm_generator)
       * [LSTM sentiment analysis](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/lstm_sentiment)
 
 # Background Reading
+  * [A Return to Machine Learning](https://medium.com/@kcimc/a-return-to-machine-learning-2de3728558eb#.q9kx12or4) by Kyle McDonald
   * [Nature of Code Neural Networks](http://natureofcode.com/book/chapter-10-neural-networks/)
   * [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
   * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 
-# Tools
+# Tools and Resources
   * [RecurrentJS](https://github.com/karpathy/recurrentjs) (JavaScript)
   * [TensorFlow](https://www.tensorflow.org/) -- Google's open source machine learning framework (C++/python)
   * [Keras](https://keras.io/) -- High level wrapper for machine learning (works on top of tensorflow)
+  * [Run Keras models in the browser](https://transcranial.github.io/keras-js/#/imdb-bidirectional-lstm)
   * [Torch-RNN](https://github.com/jcjohnson/torch-rnn) (Lua)
      * [Torch RNN Mac Install Guide](http://www.jeffreythompson.org/blog/2016/03/25/torch-rnn-mac-install/)
 
