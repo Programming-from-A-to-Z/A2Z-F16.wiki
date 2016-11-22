@@ -1,3 +1,11 @@
+# Examples
+  * Based on [RecurrentJS](https://github.com/karpathy/recurrentjs)
+      * [RNN/LSTM with p5.js](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/recurrent-p5-js)
+      * [RNN/LSTM node/express API](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/recurrent-node-js)
+  * Based on [Keras LSTM examples](https://github.com/fchollet/keras/tree/master/examples)
+      * [LSTM generator](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/lstm_generator)
+      * [LSTM sentiment analysis](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/lstm_sentiment)
+
 # Background Reading
   * [Nature of Code Neural Networks](http://natureofcode.com/book/chapter-10-neural-networks/)
   * [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
