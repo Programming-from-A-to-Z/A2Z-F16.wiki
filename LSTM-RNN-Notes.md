@@ -1,6 +1,6 @@
 ## Examples
   * Based on [RecurrentJS](https://github.com/karpathy/recurrentjs)
-      * [RNN/LSTM with p5.js](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/recurrent-p5-js)
+      * [RNN/LSTM with p5.js](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/recurrent-p5-js) - [run in the browser](https://shiffman.github.io/A2Z-F16/week11-rnn-lstm/recurrent-p5-js/)
       * [RNN/LSTM node/express API](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/recurrent-node-js)
   * Based on [Keras LSTM examples](https://github.com/fchollet/keras/tree/master/examples) and [LSTM IMDB Movie Review Tutorial](https://github.com/thenomemac/IMDB-LSTM-Tutorial/blob/master/imdbLSTM.ipynb) by Josiah Olson
       * [LSTM generator](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/lstm_generator)
