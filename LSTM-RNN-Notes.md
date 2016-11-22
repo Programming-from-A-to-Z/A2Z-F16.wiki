@@ -8,13 +8,13 @@
 
 ## Installing Tensorflow and Keras
 
-1. [Tensorflow installation](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/g3doc/get_started/os_setup.md#pip-installation) (below is for Python 2 on Mac OSX with CPU only, for other OS and GPU training, see this link) 
+1) [Tensorflow installation](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/g3doc/get_started/os_setup.md#pip-installation) (below is for Python 2 on Mac OSX with CPU only, for other OS and GPU training, see this link) 
 ```
 $ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-0.11.0-py2-none-any.whl
 $ sudo pip install --upgrade $TF_BINARY_URL
 ```
 
-2. [Keras installation](https://keras.io/#installation)
+2) [Keras installation](https://keras.io/#installation)
 
 ```
 $ sudo pip install keras
