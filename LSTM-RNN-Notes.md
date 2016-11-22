@@ -18,4 +18,5 @@
   * Model: The results of a training process (can be saved for later use).
   * Prediction: The output of a neural network with arbitrary inputs.
   * Learning Rate: This is a value that tells the neural network how fast to change its weights based on errors. When it is first training, it should learn fast but as it gets better that learning should "slow down."
+  * Perplexity: A measurement of accuracy: how much is the model guessing?  A perplexity of 1 is no guessing, a perplexity of 10 is guessing between 10 options.
 
