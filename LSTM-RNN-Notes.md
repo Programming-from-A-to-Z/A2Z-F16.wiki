@@ -6,20 +6,6 @@
       * [LSTM generator](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/lstm_generator)
       * [LSTM sentiment analysis](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week11-rnn-lstm/lstm_sentiment)
 
-## Installing Tensorflow and Keras
-
-1) [Tensorflow installation](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/g3doc/get_started/os_setup.md#pip-installation) (below is for Python 2 on Mac OSX with CPU only, for other OS and GPU training, see this link) 
-```
-$ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-0.11.0-py2-none-any.whl
-$ sudo pip install --upgrade $TF_BINARY_URL
-```
-
-2) [Keras installation](https://keras.io/#installation)
-
-```
-$ sudo pip install keras
-```
-
 ## Background Reading
   * [A Return to Machine Learning](https://medium.com/@kcimc/a-return-to-machine-learning-2de3728558eb#.q9kx12or4) by Kyle McDonald
   * [Nature of Code Neural Networks](http://natureofcode.com/book/chapter-10-neural-networks/)
@@ -46,6 +32,18 @@ $ sudo pip install keras
   * Perplexity: A measurement of accuracy: how much is the model guessing?  A perplexity of 1 is no guessing, a perplexity of 10 is guessing between 10 options.
   * Temperature: Affects the randomness of predictions.  High temperatures (1.0+) will produce more unexpected outcomes but you'll see more "errors".  Low temperatures will produce expected outcomes, but include a lot of repetition or most common words.
   
+## Installing Tensorflow and Keras
 
+1) [Tensorflow installation](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/g3doc/get_started/os_setup.md#pip-installation) (below is for Python 2 on Mac OSX with CPU only, for other OS and GPU training, see this link) 
+```
+$ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-0.11.0-py2-none-any.whl
+$ sudo pip install --upgrade $TF_BINARY_URL
+```
+
+2) [Keras installation](https://keras.io/#installation)
+
+```
+$ sudo pip install keras
+```
 
 
