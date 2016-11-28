@@ -7,8 +7,8 @@ It's up to you to design your "user testing".  It can mean something different f
 If you are not sure how to design your testing, e-mail me and we'll discuss.
 
 ### Group A Presenters: 9:00 - 10:00
-* Rebecca, Daniel, Chino, Jared, Ravyn, Marcela, Chelsea, Becca & Leslie
+* Rebecca, Daniel, Chino, Jared, Ravyn, Marcela, Chelsea, Ondina & Joakim
 
 ### Group B Presenters: 10:15 - 11:15
-* Isabel, Nikita, Ying, Ruta, Jessica, Ondina & Joakim, Yiting, Serena
+* Isabel, Nikita, Ying, Ruta, Jessica, Yiting, Serena, Becca & Leslie
 
