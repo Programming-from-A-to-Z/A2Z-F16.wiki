@@ -13,6 +13,7 @@
 
 ## Final Project Documentation
 * Jared --
+* Marcela -- blog 
 * Becca & Leslie --
 * Isabel --
 * Ying --
@@ -20,7 +21,6 @@
 * Nikita --
 * Ondina & Joakim --
 * Ravyn --
-* Marcela --
 * Yiting --
 * Ruta --
 * Chelsea --
