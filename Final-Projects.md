@@ -12,19 +12,19 @@
 * If you are presenting outside of room 15, please indicate below.
 
 ## Final Project Documentation
-* Jared
-* Becca & Leslie
-* Isabel
-* Ying
-* Jessica
-* Nikita
-* Ondina & Joakim
-* Ravyn
-* Marcela
-* Yiting
-* Ruta
-* Chelsea
-* Daniel
-* Chino
-* Rebecca
-* Serena
+* Jared --
+* Becca & Leslie --
+* Isabel --
+* Ying --
+* Jessica --
+* Nikita --
+* Ondina & Joakim --
+* Ravyn --
+* Marcela --
+* Yiting --
+* Ruta --
+* Chelsea --
+* Daniel --
+* Chino --
+* Rebecca --
+* Serena --
