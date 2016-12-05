@@ -27,6 +27,4 @@
 * Daniel
 * Chino
 * Rebecca
-
-
 * Serena
