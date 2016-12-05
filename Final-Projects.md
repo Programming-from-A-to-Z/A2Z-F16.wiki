@@ -19,7 +19,7 @@
 * Ying --
 * Jessica --
 * Nikita --
-* Ondina & Joakim --
+* Ondina & Joakim -- [Shaping Characters](http://ondinafrate.com/2016/12/04/shaping-characters/)
 * Ravyn --
 * Yiting --
 * Ruta --
