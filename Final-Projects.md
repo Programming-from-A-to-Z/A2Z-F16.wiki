@@ -22,7 +22,7 @@
 * Ondina & Joakim -- [Shaping Characters](http://ondinafrate.com/2016/12/04/shaping-characters/)
 * Ravyn --
 * Yiting --
-* Ruta --
+* Ruta -- [RiTa.js](https://github.com/rutaitp/text-generator-ritajs) [Markov Chain](https://github.com/rutaitp/text-generator-markov)
 * Chelsea --
 * Daniel --
 * Chino --
