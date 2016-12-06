@@ -13,7 +13,7 @@
 
 ## Final Project Documentation
 * Jared --
-* Marcela -- blog 
+* Marcela -- [Aurora Borealis](http://itp.marcelanowak.com/aurora-borealis-forecast/) 
 * Becca & Leslie --
 * Isabel --
 * Ying --
