@@ -22,7 +22,7 @@
 * Ondina & Joakim -- [Shaping Characters](http://ondinafrate.com/2016/12/04/shaping-characters/)
 * Ravyn -- [Emoji Stories](http://www.ravynwhitley.com/a2z-final/)
 * Yiting --
-* Ruta -- [RiTa.js](https://github.com/rutaitp/text-generator-ritajs) [Markov Chain](https://github.com/rutaitp/text-generator-markov)
+* Ruta -- [RiTa.js](https://github.com/rutaitp/text-generator-ritajs), [Markov Chain](https://github.com/rutaitp/text-generator-markov), [documentation](http://www.itpruta.com/programming-a2z-final-tedxtalk-generator/)
 * Chelsea --
 * Daniel --
 * Chino --
