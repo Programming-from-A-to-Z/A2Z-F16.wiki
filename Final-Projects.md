@@ -17,7 +17,7 @@
 * Becca & Leslie --
 * Isabel --
 * Ying --
-* Jessica --
+* Jessica --[UnseenPlacesUSA](http://itp.jscottdutcher.com/?p=344)
 * Nikita --
 * Ondina & Joakim -- [Shaping Characters](http://ondinafrate.com/2016/12/04/shaping-characters/)
 * Ravyn -- [Emoji Stories](http://www.ravynwhitley.com/a2z-final/)
