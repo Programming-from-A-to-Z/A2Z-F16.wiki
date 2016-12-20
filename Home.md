@@ -7,6 +7,7 @@
 * [Week 7 - Markov](https://github.com/shiffman/A2Z-F16/wiki/Week-7-Homework)
 * [Week 8 - CFG](https://github.com/shiffman/A2Z-F16/wiki/Week-8-Homework)
 * [Final Project Proposals](https://github.com/shiffman/A2Z-F16/wiki/Final-Project-Proposals)
+* [Final Projects](https://github.com/shiffman/A2Z-F16/wiki/Final-Projects)
 
 ## Other pages
 
