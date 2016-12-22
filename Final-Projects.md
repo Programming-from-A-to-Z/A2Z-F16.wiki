@@ -12,7 +12,7 @@
 * If you are presenting outside of room 15, please indicate below.
 
 ## Final Project Documentation
-* Jared --
+* Jared -- [Words Amok] (http://www.gemuse.org/WA2W1/) [and writeup] (http://www.gemuse.org/2016/12/19/words-are-amok-again/)
 * Marcela -- [Aurora Borealis](http://itp.marcelanowak.com/aurora-borealis-forecast/) 
 * Becca & Leslie --
 * Isabel --
