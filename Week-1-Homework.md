@@ -46,3 +46,4 @@
 * Serena -- [Poetry Exchange] (https://serenaparr.github.io/PoetryProgramming/)
 * Viniyata -- [Soundstories](http://itp.viniyatapany.com/programming-a2z/paz-week1/)
 * Ying -- [Clean Your Vocabulary Wall!] (http://heying.info/Vocabulary_Wall/)
+* Richard -- [The Last Question](https://rlapham.github.io/JS/last_question/)
