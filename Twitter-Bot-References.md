@@ -2,7 +2,7 @@ These categories are loose approximations to mostly just break up the list.  Add
 
 * [A Twitter list for the bots below and many more](https://twitter.com/shiffman/lists/bots)
 * [Ok, a better more comprehensive twitter bot list](https://twitter.com/ckolderup/lists/the-fall-of-humanity/members)
-* [A better bot wiki, making this wiki unnecessary](https://botwiki.org/tag/twitterbot)
+* [A better bot wiki, making this wiki unnecessary](https://botwiki.org/bots/twitterbots/)
 
 ## Conceptual Landscape
 * [Darius Kazemi Eyeo talk](https://vimeo.com/112289364)
